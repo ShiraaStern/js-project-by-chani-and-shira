@@ -1,0 +1,28 @@
+{
+    "clothes": [
+        {
+            "shirt": "shirt1",
+            "skirt": "skirt1",
+            "shoes": "shoes1",
+            "hat": "hat1"
+        },
+        {
+            "shirt": "shirt2",
+            "skirt": "skirt2",
+            "shoes": "shoes2",
+            "hat": "hat2"
+        },
+        {
+            "shirt": "shirt3",
+            "skirt": "skirt3",
+            "shoes": "shoes3",
+            "hat": "hat3"
+        },
+        {
+            "shirt": "shirt4",
+            "skirt": "skirt4",
+            "shoes": "shoes4",
+            "hat": "hat4"
+        }
+    ]
+}

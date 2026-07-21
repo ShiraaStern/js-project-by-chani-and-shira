@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    padding: 5%;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    position: relative;
+    direction: ltr;
+}
+
+/* רקע מטושטש */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("./assets/צילום מסך 2026-04-30 221349.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(8px) brightness(0.6);
+
+    transform: scale(1.05);
+
+    z-index: -2;
+}
+
+/* שכבת כהות */
+body::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.2);
+    z-index: -1;
+}
+
+#LoginForm {
+    width: 350px;
+    padding: 40px 30px;
+
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    animation: fadeIn 1s ease;
+}
+
+/* שדות */
+#LoginForm input {
+    direction: rtl;
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+
+    padding: 0 15px;
+    font-size: 16px;
+
+    background: rgba(255, 255, 255, 0.18);
+    color: white;
+
+    transition: 0.3s;
+}
+
+/* placeholder */
+#LoginForm input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* focus */
+#LoginForm input:focus {
+    background: rgba(255, 255, 255, 0.28);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+}
+
+/* כפתור */
+#submit {
+    cursor: pointer;
+    font-weight: bold;
+    background: linear-gradient(135deg, #DA4997, #DA4997) !important;
+    color: white;
+    letter-spacing: 1px;
+}
+
+#submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(218, 73, 151, 0.5);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

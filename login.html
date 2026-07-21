@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN-Doll-Game</title>
+    <script src="./jquery-3.2.1.js"></script>
+    <link rel="stylesheet" href="./login.css">
+        <link rel="stylesheet" href="./start.css">
+
+</head>
+
+<body>
+        <div class="game-title-container">
+        <h1 class="sparkle-text">
+            
+            <span class="letter">🎯</span>
+            <span class="letter">ה</span>
+            <span class="letter">ב</span>
+            <span class="letter">ו</span>
+            <span class="letter">ב</span>
+
+            <span class="space">&nbsp;</span>
+
+            <span class="letter">ל</span>
+            <span class="letter">ו</span>
+            <span class="letter">ב</span>
+
+        </h1>
+    </div>
+    <form id="LoginForm" action="">
+        <input type="text" id="name" required pattern="[א-תA-Za-z]+" title="יש לכתוב שם עם אותיות בלבד"
+            placeholder="שם">
+        <input type="password" id="password" required pattern="\w+" title="נא להזין סיסמה עם אותיות וספרות בלבד"
+            placeholder="סיסמה">
+        <input id="submit" type="submit" value="להתחלת המשחק">
+    </form>
+    <script src="./login.js"></script>
+</body>
+
+</html>
